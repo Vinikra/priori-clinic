@@ -52,7 +52,7 @@ export default function Footer() {
       </div>
 
       {/* Big Branding Watermark */}
-      <div className="font-display-lg text-[100px] md:text-[200px] font-bold opacity-5 absolute bottom-0 left-0 -mb-10 select-none text-on-surface pointer-events-none w-full overflow-hidden whitespace-nowrap z-0">
+      <div className="font-display-lg text-[64px] md:text-[200px] font-bold opacity-5 absolute bottom-0 left-0 md:-mb-10 select-none text-on-surface pointer-events-none w-full overflow-hidden whitespace-nowrap z-0 flex items-end">
         PRIORI CLINIC
       </div>
     </footer>

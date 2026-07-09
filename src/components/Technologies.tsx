@@ -23,12 +23,12 @@ export default function Technologies() {
   ];
 
   return (
-    <section id="tecnologias" className="w-full max-w-[1280px] mx-auto px-4 md:px-margin-desktop py-24">
+    <section id="tecnologias" className="w-full max-w-[1280px] mx-auto px-4 md:px-margin-desktop py-12 md:py-24">
       <div className="mb-12 text-center max-w-3xl mx-auto">
-        <h2 className="font-headline-lg text-[32px] md:text-[40px] text-on-surface mb-4">
+        <h2 className="font-headline-lg text-[28px] md:text-[40px] text-on-surface mb-4 leading-tight">
           Tecnologia de Nível Internacional a Serviço do Seu <span className="text-primary font-bold">Conforto.</span>
         </h2>
-        <p className="font-body-lg text-on-surface-variant">
+        <p className="font-body-lg text-on-surface-variant text-[16px] md:text-[18px]">
           Nosso compromisso com a excelência exige os melhores equipamentos do mundo. Conheça as inovações que transformam sua visita em uma experiência indolor, ágil e extraordinária.
         </p>
       </div>

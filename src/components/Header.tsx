@@ -27,18 +27,18 @@ export default function Header() {
         </nav>
 
         {/* Trailing Action */}
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-2 md:gap-4">
           <a
-            className="hidden md:flex items-center justify-center bg-surface-container-highest text-on-surface font-label-sm text-label-sm font-semibold rounded-full px-6 py-2 hover:bg-surface-variant transition-colors"
+            className="flex items-center justify-center bg-surface-container-highest text-on-surface font-label-sm text-sm md:text-label-sm font-semibold rounded-full px-4 md:px-6 py-2 hover:bg-surface-variant transition-colors"
             href="https://wa.me/5566992196045?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Priori%20Clinic%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
             target="_blank"
             rel="noopener noreferrer"
           >
-            Agendar Consulta
+            <span className="md:hidden flex items-center justify-center">
+              <span className="material-symbols-outlined text-[20px]">calendar_month</span>
+            </span>
+            <span className="hidden md:inline">Agendar Consulta</span>
           </a>
-          <button className="md:hidden text-on-surface p-2 rounded-full hover:bg-surface-variant/50 transition-colors">
-            <span className="material-symbols-outlined">menu</span>
-          </button>
         </div>
       </div>
     </header>

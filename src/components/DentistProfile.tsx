@@ -1,10 +1,10 @@
 export default function DentistProfile() {
   return (
-    <section id="sobre" className="w-full max-w-[1280px] mx-auto px-4 md:px-margin-desktop py-24 bg-surface-container-low rounded-3xl mb-24">
-      <div className="flex flex-col md:flex-row items-center gap-12">
+    <section id="sobre" className="w-full max-w-[1280px] mx-auto px-4 md:px-margin-desktop py-12 md:py-24 mb-16 md:mb-24">
+      <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 bg-surface-container-low rounded-3xl p-6 md:p-12">
         <div className="w-full md:w-1/2 flex justify-center">
           {/* Espaço para a foto da dentista */}
-          <div className="relative w-72 h-72 md:w-96 md:h-96 rounded-full overflow-hidden border-8 border-surface-container-lowest shadow-xl">
+          <div className="relative w-56 h-56 md:w-96 md:h-96 rounded-full overflow-hidden border-8 border-surface-container-lowest shadow-xl">
             <img 
               src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
               alt="Cirurgiã Dentista" 
