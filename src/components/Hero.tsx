@@ -56,8 +56,8 @@ export default function Hero() {
 
         {/* Right Column: Quick Links & Pagination */}
         <div className="flex flex-col justify-end items-end mt-auto pb-4 md:pb-8 w-full md:w-auto">
-          {/* Service Pills - Ocultos em telas muito pequenas */}
-          <div className="hidden lg:flex flex-wrap justify-end gap-3 mb-16 max-w-md">
+          {/* Service Pills */}
+          <div className="flex flex-wrap justify-end gap-2 md:gap-3 mb-8 md:mb-16 w-full md:max-w-md">
             <span className="glass-panel text-white px-6 py-2 rounded-full font-label-sm text-label-sm">Laser LiteTouch</span>
             <span className="glass-panel text-white px-6 py-2 rounded-full font-label-sm text-label-sm">Escaneamento iTero</span>
             <span className="glass-panel text-white px-6 py-2 rounded-full font-label-sm text-label-sm">Câmera Intraoral</span>
