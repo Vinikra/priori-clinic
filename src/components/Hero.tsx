@@ -62,7 +62,7 @@ export default function Hero() {
             <span className="glass-panel text-white px-6 py-2 rounded-full font-label-sm text-label-sm">Escaneamento iTero</span>
             <span className="glass-panel text-white px-6 py-2 rounded-full font-label-sm text-label-sm">Câmera Intraoral</span>
             <span className="glass-panel text-white px-6 py-2 rounded-full font-label-sm text-label-sm">Ortodontia</span>
-            <span className="glass-panel text-white px-6 py-2 rounded-full font-label-sm text-label-sm">Ortopedia Funcional</span>
+            <span className="glass-panel text-white px-6 py-2 rounded-full font-label-sm text-label-sm">Ortopedia Funcional dos Maxilares</span>
           </div>
 
           {/* Bottom Nav Line */}
