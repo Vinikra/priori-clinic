@@ -6,8 +6,8 @@ export default function DentistProfile() {
           {/* Espaço para a foto da dentista */}
           <div className="relative w-56 h-56 md:w-96 md:h-96 rounded-full overflow-hidden border-8 border-surface-container-lowest shadow-xl">
             <img 
-              src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-              alt="Cirurgiã Dentista" 
+              src="/fernanda-marques.jpg" 
+              alt="Dra. Fernanda Marques - Cirurgiã Dentista" 
               className="w-full h-full object-cover"
             />
           </div>
