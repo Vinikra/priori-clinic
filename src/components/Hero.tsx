@@ -1,5 +1,3 @@
-import React from 'react';
-
 export default function Hero() {
   return (
     <section id="home" className="relative w-full h-[921px] min-h-[600px] flex items-center justify-center p-4 md:p-8 mt-20">

@@ -1,5 +1,3 @@
-import React from 'react';
-
 export default function DentistProfile() {
   return (
     <section id="sobre" className="w-full max-w-[1280px] mx-auto px-4 md:px-margin-desktop py-24 bg-surface-container-low rounded-3xl mb-24">

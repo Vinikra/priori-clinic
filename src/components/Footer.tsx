@@ -1,5 +1,3 @@
-import React from 'react';
-
 export default function Footer() {
   return (
     <footer id="contato" className="bg-surface-container-lowest text-primary font-body-md text-body-md w-full pt-24 pb-8 relative overflow-hidden mt-section-gap border-t border-outline-variant/30">
