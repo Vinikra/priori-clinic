@@ -4,10 +4,10 @@ export default function Hero() {
       {/* Background Image with Overlay */}
       <div className="absolute inset-2 md:inset-4 rounded-2xl md:rounded-[32px] overflow-hidden">
         <div className="absolute inset-0 bg-black/60 md:bg-black/50 z-10"></div>
-        {/* Usando uma foto placeholder, idealmente a foto da clínica ou de sorriso premium */}
+        {/* Imagem gerada pelo Higgsfield AI - Fundo premium da clínica */}
         <div
           className="bg-cover bg-center bg-no-repeat w-full h-full absolute inset-0"
-          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=2560&q=80')" }}
+          style={{ backgroundImage: "url('/hero-bg.png')" }}
         ></div>
       </div>
 
@@ -42,7 +42,7 @@ export default function Hero() {
             <div className="relative h-32 rounded-lg overflow-hidden">
               <div
                 className="bg-cover bg-center w-full h-full"
-                style={{ backgroundImage: "url('https://images.unsplash.com/photo-1598256989800-fea5ce5146f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')" }}
+                style={{ backgroundImage: "url('/hero-laser.png')" }}
               ></div>
               <button className="absolute inset-0 m-auto w-10 h-10 bg-white/30 backdrop-blur-sm rounded-full flex items-center justify-center text-white hover:bg-white/50 transition-colors">
                 <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>play_arrow</span>
